@@ -26,7 +26,7 @@ author:
   avatar           : "profile_test.png"
   name             : "Bumho Son"
   pronouns         : # example: "she/her"  
-  bio              : "Assistant Professor of Management Science at Chung-Ang University, School of Business Administration"
+  bio              : "Assistant Professor of Management Science<br />Chung-Ang University,<br />School of Business Administration"
   location         : "Seoul, South Korea"
   employer         : "Chung-Ang University"
   uri              : # URL
@@ -125,7 +125,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
@@ -227,9 +227,6 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
   projects:
     output: true
     permalink: /:collection/:path/
@@ -273,15 +270,6 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
   # _projects
   - scope:
       path: ""
